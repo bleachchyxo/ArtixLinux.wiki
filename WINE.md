@@ -71,7 +71,7 @@ Since we using [Artix Linux](https://artixlinux.org/) and we need to install fro
 sudo pacman -S trizen
 ```
 
-Using `trizen` we going to download a compiled verison of [DXVK](https://github.com/doitsujin/dxvk)
+Using `trizen` we going to download a compiled version of [DXVK](https://github.com/doitsujin/dxvk)
 
 ```
 trizen -S dxvk-bin
