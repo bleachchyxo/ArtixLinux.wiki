@@ -82,3 +82,11 @@ To install `DXVK` in the `wine prefix` you need to locate the `setup_dxvk.sh` ex
 ```
 WINEPREFIX="/path/" /usr/share/dxvk/setup_dxvk.sh install
 ```
+
+# Running applications
+
+To run applications from your `wine prefix` we simply need to tell `Wine` to load our application inside our Wine specified enviroment (wine prefix).
+
+```
+WINEPREFIX="/path/" wine "/path/application
+```
