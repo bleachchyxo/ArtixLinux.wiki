@@ -23,3 +23,19 @@ wine --version
 # Wine prefix
 
 A `Wine prefix` refers to a specific directory created by the `Wine` software that simulates a Windows environment for running Windows applications on Linux. Each prefix can be customized to host different applications, allowing for separate configurations and settings.
+
+## Creating a wine prefix
+
+Create a directory where you want to store all the game files and related.
+
+```
+mkdir /path/
+```
+Now we will turn that directory into a `wine prefix` by using the following command;
+
+```
+WINEPREFIX="/path/" winecfg
+```
+- Replace `/path/` to the actual path of the directory you just created
+
+Once the `winecfg` window appers the prefix is created and you can close the window.
