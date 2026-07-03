@@ -80,5 +80,5 @@ trizen -S dxvk-bin
 To install `DXVK` in the `wine prefix` you need to locate the `setup_dxvk.sh` executable and run the following command;
 
 ```
-WINEPREFIX="/path/" /usr/share/dxvk/setup_dxvk.sh instal
+WINEPREFIX="/path/" /usr/share/dxvk/setup_dxvk.sh install
 ```
