@@ -59,7 +59,7 @@ WINEPREFIX="/path/" winetricks --force corefonts tahoma
 WINEPREFIX="/path/" winetricks --force vcrun2005 vcrun2008 vcrun2010 vcrun2012 vcrun2013 vcrun2015 vcrun2017 vcrun2019 vcrun2022
 ```
 
-## DXVK
+# DXVK
 
 `DXVK` is an open-source translation layer which converts Direct3D 8/9/10/11 calls to `Vulkan`. It is used by Proton/Steam for `Linux`, by Intel Windows drivers, VirtualBox 7.x, and it can be used to run Direct3D-based games under Windows using `Vulkan`. 
 
