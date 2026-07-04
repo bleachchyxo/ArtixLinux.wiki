@@ -56,7 +56,16 @@ WINEPREFIX="/path/" winetricks --force corefonts tahoma
 `Visual C++ Redistributables` are another excellent example because they're among the most commonly required components on many Windows applications and games. So to install the famous "Visual C++ Redistributable Runtimes All-in-One":
 
 ```
-WINEPREFIX="/path/" winetricks --force vcrun2005 vcrun2008 vcrun2010 vcrun2012 vcrun2013 vcrun2015 vcrun2017 vcrun2019 vcrun2022
+WINEPREFIX="/path/" winetricks -q --force \
+    vcrun2005 \
+    vcrun2008 \
+    vcrun2010 \
+    vcrun2012 \
+    vcrun2013 \
+    vcrun2015 \
+    vcrun2017 \
+    vcrun2019 \
+    vcrun2022
 ```
 
 # DXVK
