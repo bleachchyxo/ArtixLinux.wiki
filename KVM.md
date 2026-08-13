@@ -15,3 +15,8 @@ set the services by default
     sudo ln -s /etc/runit/sv/libvirtd /etc/runit/runsvdir/default
     sudo ln -s /etc/runit/sv/virtlockd /etc/runit/runsvdir/default
     sudo ln -s /etc/runit/sv/virtlogd /etc/runit/runsvdir/default
+
+Start the network
+
+    $ sudo virsh net-start default
+
