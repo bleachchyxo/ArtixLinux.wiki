@@ -18,5 +18,5 @@ set the services by default
 
 Start the network
 
-    $ sudo virsh net-start default
+    sudo virsh net-start default
 
