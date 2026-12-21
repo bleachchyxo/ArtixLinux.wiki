@@ -20,3 +20,4 @@ Start the network
 
     sudo virsh net-start default
 
+for spcie display; sudo pacman -S qemu-desktop qemu-ui-spice-core qemu-ui-spice-app qemu-hw-display-virtio-vga
