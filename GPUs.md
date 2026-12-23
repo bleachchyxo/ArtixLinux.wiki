@@ -9,3 +9,8 @@ or
 reboot
 
     lspci -k -d ::03xx
+
+
+temporarly setup 
+
+    sudo pacman -S linux-headers nvidia-580xx-dkms nvidia-580xx-utils nvidia-580xx-settings
